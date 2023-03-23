@@ -37,4 +37,5 @@ Before you tag the release, check that:
   and sdist builds and uploads to PyPI.
 - Check that the PyPI page is updated.
 - [TBD] Instructions for updating the documentation build.
+- Open an issue at https://github.com/enthought/buildsystem to request an egg build.
 - Announce the release on appropriate channels.
