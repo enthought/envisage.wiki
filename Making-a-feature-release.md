@@ -21,8 +21,8 @@ Before you tag the release, check that:
   (and not-so-recently-merged) PRs.
 - The version number in `pyproject.toml` matches the intended release version.
 - The package builds cleanly with `python -m build`, the generated source
-  distribution and wheel pass a `twine check --strict` check, the package can
-  be installed into a venv, and all tests pass.
+  distribution and wheel pass a `twine check --strict` check.
+- The package can be installed into a venv, and all tests pass.
 
 Consider also testing downstream packages against the candidate release commit.
 
