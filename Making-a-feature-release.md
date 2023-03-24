@@ -24,6 +24,8 @@ Before you tag the release, check that:
   distribution and wheel pass a `twine check --strict` check, the package can
   be installed into a venv, and all tests pass.
 
+Consider also testing downstream packages against the candidate release commit.
+
 ## Making the release
 
 - Use an *annotated* tag to tag the release: for example with `git tag -a 7.1.0`.
