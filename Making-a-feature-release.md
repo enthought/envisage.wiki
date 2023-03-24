@@ -38,6 +38,19 @@ Consider also testing downstream packages against the candidate release commit.
 - Publish the release on GitHub. This should automatically trigger wheel
   and sdist builds and uploads to PyPI.
 - Check that the PyPI page is updated.
-- [TBD] Instructions for updating the documentation build.
 - Open an issue at https://github.com/enthought/buildsystem to request an egg build.
 - Announce the release on appropriate channels.
+
+## Updating documentation
+
+- Run the "Test the documentation build" workflow on the released tag. This will create an
+  artifact containing the built docs. If using `gh`, you can use something like: `gh workflow run test-doc-build.yml --ref 7.1.0`
+- Check out the `gh-pages` branch.
+- Move existing docs (for the previous release) into a new subdirectory with name of the form
+  `<major>.<minor>` (for example, `7.0`)
+- Download the documentation artifact: `gh run download -n documentation`
+- Copy contents of the unpacked `html` directory to top level.
+- Check that the documentation looks and works as expected (including the search functionality).
+  You can do this by starting a local server with `python -m http.server` and navigating to
+  `localhost:8000`.
+- Make a PR to update the documentation.
