@@ -20,6 +20,7 @@ Before you tag the release, check that:
 - The changelog file `CHANGES.rst` is up to date, including all recently-merged
   (and not-so-recently-merged) PRs.
 - The version number in `pyproject.toml` matches the intended release version.
+- All copyright header end years are up to date.
 - The package builds cleanly with `python -m build`, the generated source
   distribution and wheel pass a `twine check --strict` check.
 - The package can be installed into a venv, and all tests pass.
